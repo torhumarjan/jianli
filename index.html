@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="auto">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="职业驾驶员个人简历：A1/A2 准驾，二十余年安全行车经验，胜任大型客车与重型货车驾驶。">
+<meta property="og:title" content="托尔胡玛 · 个人简历">
+<meta property="og:description" content="职业驾驶员个人简历：A1/A2 准驾，二十余年安全行车经验，胜任大型客车与重型货车驾驶。">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="zh_CN">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0e8a80">
+<title>托尔胡玛 · 个人简历</title>
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="preload" as="image" href="assets/images/truck.webp" type="image/webp" fetchpriority="high">
+<!-- 首屏防闪烁：在样式生效前确定主题，避免“自动”模式先白后暗 -->
+<script>
+(function(){
+  try{
+    var m = localStorage.getItem("resume-theme") || "auto";
+    if(["auto","light","dark"].indexOf(m) === -1) m = "auto";
+    var resolved = m;
+    if(m === "auto"){
+      var h = new Date().getHours();
+      var sd = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      resolved = (sd || h < 6 || h >= 18) ? "dark" : "light";
+    }
+    var root = document.documentElement;
+    root.setAttribute("data-theme", resolved);
+    root.setAttribute("data-mode", m);
+  }catch(e){}
+})();
+</script>
+<!-- DPlayer 本地资源：assets/vendor/DPlayer.min.css / DPlayer.min.js -->
+<link rel="stylesheet" href="assets/vendor/DPlayer.min.css">
+<!-- Font Awesome 本地资源：assets/vendor/fontawesome/css/font-awesome.min.css（字体在 ../fonts/ 下） -->
+<link rel="stylesheet" href="assets/vendor/fontawesome/css/font-awesome.min.css">
+<style>
+/* ===================== 主题变量 ===================== */
+:root{
+  --bg:#f4f6f8;
+  --bg-soft:#ffffff;
+  --bg-card:#ffffff;
+  --text:#1f2d33;
+  --text-sub:#5b6b72;
+  --line:#e2e8ec;
+  --accent:#0a766d;
+  --accent-dark:#075e57;
+  --accent-fill:#0a766d;
+  --accent-soft:#e2f3f1;
+  --accent-2:#e8912d;
+  --accent-2-soft:#fdf1e3;
+  --accent-2-text:#9c5b10;
+  --hero-grad:linear-gradient(135deg,#0e8a80 0%,#12a59a 55%,#e8912d 130%);
+  --placeholder:#d9e1e5;
+  --placeholder-text:#4c666e;
+  --music-bg:rgba(255,255,255,.86);
+  --text-main:#1f2d33;
+  /* 背景光晕色（浅色） */
+  --glow-a:rgba(14,138,128,.16);
+  --glow-b:rgba(232,145,45,.12);
+  --glow-c:rgba(18,165,154,.10);
+  /* 卡片内光晕色（浅色） */
+  --card-glow-a:rgba(14,138,128,.11);
+  --card-glow-b:rgba(232,145,45,.07);
+  --radius:18px;
+  --radius-sm:12px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  /* 分层立体阴影（日间） */
+  --shadow-card:inset 0 1px 0 rgba(255,255,255,.85), 0 1px 2px rgba(31,45,51,.08), 0 8px 20px rgba(31,45,51,.10);
+  --shadow-card-hover:inset 0 1px 0 rgba(255,255,255,.9), 0 2px 4px rgba(31,45,51,.10), 0 16px 32px rgba(31,45,51,.16);
+  --shadow-btn:0 3px 0 var(--accent-dark), 0 7px 14px rgba(14,138,128,.28);
+  --shadow-btn-press:0 1px 0 var(--accent-dark), 0 3px 8px rgba(14,138,128,.22);
+  --shadow-nav:0 4px 16px rgba(31,45,51,.10);
+  --hi-line:rgba(255,255,255,.7);
+}
+html[data-theme="light"]{
+  --bg:#f4f6f8;--bg-soft:#ffffff;--bg-card:#ffffff;--text:#1f2d33;--text-sub:#5b6b72;
+  --line:#e2e8ec;--accent:#0a766d;--accent-dark:#075e57;--accent-fill:#0a766d;--accent-soft:#e2f3f1;--accent-2:#e8912d;--accent-2-soft:#fdf1e3;--accent-2-text:#9c5b10;
+  --placeholder:#d9e1e5;--placeholder-text:#4c666e;
+  --text-main:#1f2d33;
+  --shadow-card:inset 0 1px 0 rgba(255,255,255,.85), 0 1px 2px rgba(31,45,51,.08), 0 8px 20px rgba(31,45,51,.10);
+  --shadow-card-hover:inset 0 1px 0 rgba(255,255,255,.9), 0 2px 4px rgba(31,45,51,.10), 0 16px 32px rgba(31,45,51,.16);
+  --shadow-btn:0 3px 0 var(--accent-dark), 0 7px 14px rgba(14,138,128,.28);
+  --shadow-btn-press:0 1px 0 var(--accent-dark), 0 3px 8px rgba(14,138,128,.22);
+  --shadow-nav:0 4px 16px rgba(31,45,51,.10);
+  --hi-line:rgba(255,255,255,.7);
+}
+html[data-theme="dark"]{
+  --bg:#10181b;--bg-soft:#172226;--bg-card:#1c292e;--text:#e8f0f2;--text-sub:#9db4bb;
+  --line:#2b3a40;--accent:#2bb8ab;--accent-dark:#1d857d;--accent-fill:#197a72;--accent-soft:#1d3a38;--accent-2:#f0a24a;--accent-2-soft:#3a2c19;--accent-2-text:#f0a24a;
+  --placeholder:#26363c;--placeholder-text:#93aab1;
+  --music-bg:rgba(28,41,46,.86);
+  --text-main:#e8f0f2;
+  /* 背景光晕色（深色） */
+  --glow-a:rgba(43,184,171,.14);
+  --glow-b:rgba(240,162,74,.10);
+  --glow-c:rgba(43,184,171,.08);
+  /* 卡片内光晕色（深色） */
+  --card-glow-a:rgba(43,184,171,.12);
+  --card-glow-b:rgba(240,162,74,.07);
+  --shadow-card:inset 0 1px 0 rgba(255,255,255,.08), 0 1px 2px rgba(0,0,0,.30), 0 8px 22px rgba(0,0,0,.40);
+  --shadow-card-hover:inset 0 1px 0 rgba(255,255,255,.12), 0 2px 4px rgba(0,0,0,.35), 0 16px 32px rgba(0,0,0,.50);
+  --shadow-btn:0 3px 0 var(--accent-dark), 0 7px 16px rgba(0,0,0,.38);
+  --shadow-btn-press:0 1px 0 var(--accent-dark), 0 3px 8px rgba(0,0,0,.30);
+  --shadow-nav:0 4px 16px rgba(0,0,0,.35);
+  --hi-line:rgba(255,255,255,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--bg);transition:background .35s var(--ease)}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:transparent;color:var(--text);line-height:1.7;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  transition:color .35s var(--ease);
+  position:relative;
+}
+/* ===================== 背景光晕特效 ===================== */
+/* 固定层置于内容之下，青绿+橙柔光缓慢漂移；不拦截鼠标，不影响文字可读性 */
+.bg-aura{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bg-aura span{
+  position:absolute;display:block;border-radius:50%;filter:blur(70px);will-change:transform;
+}
+.bg-aura .aura-a{
+  width:46vw;height:46vw;min-width:420px;min-height:420px;top:-12vw;left:-10vw;
+  background:radial-gradient(circle,var(--glow-a) 0%,transparent 70%);
+  animation:auraFloatA 22s ease-in-out infinite alternate;
+}
+.bg-aura .aura-b{
+  width:40vw;height:40vw;min-width:380px;min-height:380px;top:38vh;right:-12vw;
+  background:radial-gradient(circle,var(--glow-b) 0%,transparent 70%);
+  animation:auraFloatB 28s ease-in-out infinite alternate;
+}
+.bg-aura .aura-c{
+  width:36vw;height:36vw;min-width:340px;min-height:340px;bottom:-14vw;left:28vw;
+  background:radial-gradient(circle,var(--glow-c) 0%,transparent 70%);
+  animation:auraFloatC 25s ease-in-out infinite alternate;
+}
+@keyframes auraFloatA{from{transform:translate(0,0) scale(1)}to{transform:translate(8vw,6vh) scale(1.12)}}
+@keyframes auraFloatB{from{transform:translate(0,0) scale(1)}to{transform:translate(-9vw,-7vh) scale(1.08)}}
+@keyframes auraFloatC{from{transform:translate(0,0) scale(1)}to{transform:translate(6vw,-8vh) scale(1.15)}}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-fill);color:#fff}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.contact-link{color:inherit;text-decoration:none}
+.contact-link:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ===================== 阅读进度条 ===================== */
+.read-progress{
+  position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  box-shadow:0 0 8px rgba(14,138,128,.5);
+  transition:width .1s linear;pointer-events:none;
+}
+
+/* ===================== 顶部工具栏 ===================== */
+.topbar{
+  position:sticky;top:0;z-index:50;background:var(--bg-soft);border-bottom:1px solid var(--line);
+  box-shadow:var(--shadow-nav);
+  -webkit-backdrop-filter:saturate(180%) blur(12px);backdrop-filter:saturate(180%) blur(12px);
+  background:color-mix(in srgb,var(--bg-soft) 86%,transparent);
+}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:58px}
+.brand{font-weight:700;font-size:16px;letter-spacing:.5px;display:flex;align-items:center;gap:9px}
+.brand span{color:var(--accent)}
+.brand-logo{width:30px;height:30px;border-radius:9px;object-fit:cover;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.top-actions{display:flex;align-items:center;gap:10px}
+.clock{font-variant-numeric:tabular-nums;font-size:14px;color:var(--text-sub);white-space:nowrap}
+.clock b{color:var(--text);font-weight:600}
+.theme-btn{
+  border:1px solid var(--line);background:var(--bg-card);color:var(--text);border-radius:999px;
+  padding:8px 15px;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+  box-shadow:var(--shadow-card);transition:transform .2s ease,box-shadow .2s ease,color .2s ease,border-color .2s ease;
+}
+.theme-btn:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.theme-btn:active{transform:translateY(1px);box-shadow:var(--shadow-card)}
+.theme-btn i{font-style:normal;line-height:1}
+
+/* ===================== 头部 Hero：全屏纯图片轮播背景 ===================== */
+.hero{position:relative;min-height:50vh;overflow:hidden;background:var(--hero-grad);color:#fff;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0;border:none;border-radius:0;box-shadow:none;background:var(--placeholder)}
+.hero-bg .carousel-track{height:100%}
+.hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(9,18,20,.42) 0%,rgba(9,18,20,.18) 52%,rgba(9,18,20,.30) 100%)}
+/* 首屏“公路中线”：底部一条半透明道路，虚线缓缓流动，呼应驾驶主题 */
+.hero-road{
+  position:absolute;left:0;right:0;bottom:-14px;height:54px;z-index:2;pointer-events:none;
+  background:linear-gradient(180deg,transparent 0%,rgba(9,18,20,.05) 40%,rgba(9,18,20,.42) 100%);
+  display:flex;align-items:flex-end;justify-content:center;overflow:hidden;
+}
+.hero-road::after{
+  content:"";width:200%;height:3px;margin-bottom:14px;border-radius:3px;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.75) 0 26px,transparent 26px 52px);
+  animation:roadFlow 2.4s linear infinite;opacity:.75;
+}
+@keyframes roadFlow{from{transform:translateX(0)}to{transform:translateX(-52px)}}
+.fs-btn{
+  position:absolute;top:18px;right:18px;z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.35);
+  background:rgba(15,25,28,.42);color:#fff;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 12px rgba(0,0,0,.28);transition:transform .2s ease,background .2s ease;
+}
+.fs-btn:hover{background:rgba(15,25,28,.62);transform:translateY(-2px)}
+
+/* ===================== 通用区块 ===================== */
+section{padding:38px 0}
+.section-title{display:flex;align-items:center;gap:10px;margin-bottom:22px;flex-wrap:wrap}
+.section-title .bar{width:6px;height:22px;border-radius:4px;background:linear-gradient(180deg,var(--accent),var(--accent-dark));box-shadow:0 2px 8px rgba(14,138,128,.35)}
+.section-title h2{font-size:21px;font-weight:700;letter-spacing:.3px}
+.section-title small{color:var(--text-sub);font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+  /* 卡片内光晕：左上青绿 + 右下暖橙，叠在卡片底色之上 */
+  background:
+    radial-gradient(120% 120% at 0% 0%,var(--card-glow-a) 0%,transparent 48%),
+    radial-gradient(120% 120% at 100% 100%,var(--card-glow-b) 0%,transparent 48%),
+    var(--bg-card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  box-shadow:var(--shadow-card);border-top:1px solid var(--hi-line);
+  background-size:180% 180%,180% 180%,auto;
+  background-position:0% 0%,100% 100%,0 0;
+  transition:transform .32s var(--ease),box-shadow .32s var(--ease),background-position .6s var(--ease);
+  animation:riseIn .6s ease both;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-card-hover);background-position:12% 12%,88% 88%,0 0}
+.card:active{transform:translateY(-2px)}
+.card h3{font-size:16px;margin-bottom:10px;color:var(--accent)}
+.card p,.card li{color:var(--text-sub);font-size:14px}
+.card ul{list-style:none}
+.card ul li{padding:6px 0 6px 20px;position:relative}
+.card ul li::before{content:"";position:absolute;left:2px;top:14px;width:7px;height:7px;border-radius:50%;background:var(--accent-2)}
+/* 专业技能网格：两列对齐，图标 + 文字，青绿/橙交替 */
+.tag-row{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:6px}
+.tag{
+  display:flex;align-items:center;gap:10px;background:var(--accent-soft);color:var(--accent);
+  border:1px solid transparent;border-radius:12px;padding:9px 13px;font-size:13.5px;font-weight:600;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5);
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s var(--ease);
+}
+.tag i{
+  width:24px;height:24px;flex-shrink:0;border-radius:7px;background:var(--bg-card);
+  display:flex;align-items:center;justify-content:center;font-size:12px;
+  transition:transform .25s var(--ease);
+}
+.tag.alt{background:var(--accent-2-soft);color:var(--accent-2-text)}
+.tag:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow-card)}
+.tag.alt:hover{border-color:var(--accent-2)}
+.tag:hover i{transform:scale(1.12)}
+/* 奇数个时最后一项横跨两列，排列更整齐 */
+.tag-row .tag:last-child:nth-child(odd){grid-column:1 / -1}
+
+/* 信息表 */
+.info-table{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:0;background:var(--bg-card);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-card);border-top:1px solid var(--hi-line);
+}
+.info-table .row{display:flex;border-bottom:1px solid var(--line);transition:background .25s var(--ease)}
+.info-table .row:hover{background:var(--accent-soft)}
+.info-table .row:nth-child(odd){border-right:1px solid var(--line)}
+.info-table .row:last-child,.info-table .row:nth-last-child(2){border-bottom:none}
+.info-table .k{width:110px;flex-shrink:0;background:var(--bg-soft);color:var(--accent);font-weight:600;font-size:13.5px;padding:14px 16px}
+.info-table .v{flex:1;padding:14px 16px;font-size:14px}
+.placeholder-text{color:var(--placeholder-text);font-style:italic}
+
+/* ===================== 图片区 ===================== */
+/* 轮播（自动播放 + 左右箭头 + 指示圆点） */
+.carousel{
+  overflow:hidden;background:var(--bg-card);border:1px solid var(--line);
+  box-shadow:var(--shadow-card-hover);border-top:1px solid var(--hi-line);
+}
+.carousel-track{display:flex;transition:transform .6s var(--ease);height:100%}
+.slide{min-width:100%;position:relative;height:100%}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--placeholder);animation:kenburns 18s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.09)}}
+.slide .ph{position:absolute;top:0;left:0;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--placeholder);color:var(--placeholder-text)}
+.slide .ph .icon{font-size:40px}
+.slide .ph small{font-size:13px}
+.slide-caption{
+  position:absolute;left:16px;bottom:56px;z-index:2;display:flex;align-items:center;gap:8px;
+  background:rgba(16,24,27,.62);color:#fff;border-radius:12px;padding:8px 14px;font-size:13px;
+  box-shadow:0 4px 12px rgba(0,0,0,.30);
+}
+.cap-badge{background:var(--accent-fill);border-radius:8px;padding:2px 10px;font-weight:700;font-size:12px;white-space:nowrap}
+.carousel-btn{
+  position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;cursor:pointer;
+  background:rgba(0,0,0,.38);color:#fff;font-size:18px;display:flex;align-items:center;justify-content:center;z-index:2;
+  box-shadow:0 4px 10px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.25);transition:transform .2s ease,background .2s ease;
+}
+.carousel-btn:hover{background:rgba(0,0,0,.55);transform:translateY(-50%) scale(1.08)}
+.carousel-btn.prev{left:14px}.carousel-btn.next{right:14px}
+.carousel-dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:2}
+.carousel-dots button{position:relative;appearance:none;-webkit-appearance:none;padding:0;border:0;font:inherit;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5);cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:width .25s var(--ease),background .25s var(--ease)}
+.carousel-dots button::after{content:"";position:absolute;inset:-8px}
+.carousel-dots button.on{background:#fff;width:20px;border-radius:999px}
+
+.hidden{display:none !important}
+
+/* ===================== 媒体播放器 ===================== */
+.media-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
+.player-card{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:18px;padding:20px;
+  box-shadow:var(--shadow-card);border-top:1px solid var(--hi-line);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.player-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-card-hover)}
+.player-card h3{font-size:16px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.video-box{position:relative;border-radius:14px;overflow:hidden;background:#000}
+.video-box::before{content:"";display:block;padding-top:56.25%}
+.video-box video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain}
+.video-box .dplayer{position:absolute;inset:0;width:100%;height:100%}
+.video-box .dplayer .dplayer-video{object-fit:contain}
+/* DPlayer 的 logo 选项默认在左上角，这里移到播放器右上角并适配站点的圆角风格 */
+.video-box .dplayer-logo{left:auto;right:16px;top:16px;max-width:44px;max-height:44px;z-index:5}
+.video-box .dplayer-logo img{width:44px;height:44px;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.32);opacity:.96}
+.media-photo{position:relative;border-radius:14px;overflow:hidden;background:var(--placeholder)}
+.media-photo::before{content:"";display:block;padding-top:75%}
+.media-photo img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.media-photo .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--placeholder-text);font-size:13px}
+.media-photo .ph .icon{font-size:30px}
+.media-fallback{
+  position:absolute;top:0;left:0;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  background:#11181b;color:#cfd8db;text-align:center;padding:20px;font-size:13px;
+}
+.media-fallback small{color:#8aa0a8;font-size:12px}
+.media-tip{font-size:12.5px;color:var(--text-sub);background:var(--bg-soft);border:1px dashed var(--line);border-radius:12px;padding:10px 14px}
+
+/* ===================== 经历时间线单卡片 ===================== */
+.timeline-card h3{font-size:16px;margin-bottom:14px;color:var(--accent)}
+.timeline-card .skills-title{margin-top:20px}
+.timeline{list-style:none;margin-bottom:6px;position:relative;padding-left:0}
+.timeline::before{
+  content:"";position:absolute;left:7px;top:24px;bottom:24px;width:2px;
+  background:linear-gradient(180deg,var(--accent),var(--accent-2));opacity:.28;border-radius:2px;
+}
+.tl-item{
+  display:flex;gap:16px;align-items:baseline;padding:11px 0;border-bottom:1px dashed var(--line);position:relative;
+  transition:transform .25s var(--ease);
+}
+.tl-item:hover{transform:translateX(4px)}
+.tl-item:last-child{border-bottom:none}
+.tl-item::before{
+  content:"";position:absolute;left:4px;top:18px;width:8px;height:8px;border-radius:50%;
+  background:var(--accent-2);box-shadow:0 0 0 4px var(--accent-2-soft);z-index:1;
+  transition:box-shadow .25s var(--ease),transform .25s var(--ease);
+}
+.tl-item:hover::before{transform:scale(1.25);box-shadow:0 0 0 6px var(--accent-2-soft)}
+.tl-date{
+  flex-shrink:0;width:150px;font-size:13px;font-weight:600;color:var(--text);
+  font-variant-numeric:tabular-nums;padding-left:20px;
+}
+.tl-text{flex:1;font-size:14px;color:var(--text-sub)}
+.timeline-summary{
+  margin-top:18px;padding:13px 16px;border-radius:12px;background:var(--accent-soft);
+  color:var(--accent);font-size:13.5px;line-height:1.7;
+}
+
+/* ===================== 工作经历与自我评价卡片 ===================== */
+.ev-intro{font-size:14px;color:var(--text-sub);line-height:1.8;margin-bottom:6px;padding:12px 14px;border-radius:12px;background:var(--accent-soft)}
+.ev-block{padding:15px 0;border-top:1px solid var(--line)}
+.ev-block:first-of-type{border-top:none;padding-top:6px}
+.ev-block h4{font-size:15px;font-weight:700;color:var(--text-main);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.ev-block ul{margin:0 0 0 18px;color:var(--text-sub);font-size:14px;line-height:1.8}
+.ev-block ul li{padding:6px 0 6px 20px}
+.adv-list{margin:6px 0 0 18px;color:var(--text-sub);font-size:14px;line-height:1.8}
+.adv-list li{padding:5px 0}
+
+/* ===================== 职业亮点卡片 ===================== */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat-card{
+  display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;
+  padding:24px 16px;position:relative;overflow:hidden;
+}
+.stat-card::after{
+  content:"";position:absolute;top:-40%;left:-30%;width:80%;height:80%;pointer-events:none;
+  background:radial-gradient(circle,rgba(14,138,128,.14),transparent 70%);
+}
+.stat-icon{
+  width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  font-size:22px;background:var(--accent-soft);border:1px solid var(--line);box-shadow:var(--shadow-card);
+  transition:transform .35s var(--ease);
+}
+.stat-card:hover .stat-icon{transform:scale(1.12) rotate(-6deg)}
+.stat-num{
+  font-size:28px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums;
+  background:linear-gradient(135deg,var(--accent),var(--accent-dark));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--accent);
+}
+.stat-label{font-size:14px;font-weight:600}
+.stat-note{font-size:12px;color:var(--text-sub)}
+.stats-title{margin-top:36px}
+@media (max-width:600px){
+  .tl-item{flex-direction:column;gap:4px}
+  .tl-date{width:auto;padding-left:20px}
+}
+
+/* ===================== 简介卡 + 音乐播放器：一排两栏 ===================== */
+.player-layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+.info-card{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:18px;padding:20px;
+  box-shadow:var(--shadow-card);border-top:1px solid var(--hi-line);
+  transition:transform .25s ease,box-shadow .25s ease;animation:riseIn .6s ease both;
+}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-card-hover)}
+.info-card h3{font-size:16px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.profile-top{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.profile-avatar{
+  flex-shrink:0;width:52px;height:52px;border-radius:50%;object-fit:cover;
+  border:1px solid var(--line);box-shadow:var(--shadow-card);background:var(--placeholder);
+}
+.profile-name{font-size:17px;font-weight:700;margin-bottom:2px}
+.profile-role{font-size:13px;color:var(--text-sub)}
+.profile-row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.profile-row:last-child{border-bottom:none}
+.profile-row span:first-child{color:var(--text-sub);flex-shrink:0}
+
+.music-card{
+  position:relative;display:flex;flex-direction:column;gap:14px;
+  background:var(--music-bg);border:1px solid var(--line);border-radius:18px;padding:20px;
+  box-shadow:var(--shadow-card-hover);border-top:1px solid var(--hi-line);
+  transition:transform .25s ease,box-shadow .25s ease;animation:riseIn .6s ease both;
+}
+.music-card h3{font-size:16px;display:flex;align-items:center;gap:8px}
+.music-card:hover{transform:translateY(-4px)}
+.music-main{display:flex;gap:16px;align-items:center;flex:1;min-width:0}
+.album{
+  flex-shrink:0;width:78px;height:78px;border-radius:50%;position:relative;overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow-card-hover);background:var(--placeholder);
+}
+.album img{width:100%;height:100%;object-fit:cover;display:block;transition:filter .3s var(--ease)}
+.album::after{
+  content:"";position:absolute;top:50%;left:50%;width:12px;height:12px;border-radius:50%;
+  background:var(--bg-card);border:2px solid var(--accent);transform:translate(-50%,-50%);z-index:2;
+  box-shadow:0 1px 3px rgba(0,0,0,.2);
+}
+.music-card.playing .album img{animation:spin 12s linear infinite}
+.album .album-icon{
+  position:absolute;inset:0;display:none;align-items:center;justify-content:center;font-size:28px;
+  color:var(--placeholder-text);background:var(--placeholder);
+}
+.music-body{flex:1;min-width:0}
+.music-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:10px}
+.music-title{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.music-artist{font-size:12.5px;color:var(--text-sub);margin-top:2px}
+.music-time{font-size:12px;color:var(--text-sub);white-space:nowrap;font-variant-numeric:tabular-nums}
+.music-progress{position:relative;height:6px;border-radius:999px;background:var(--line);cursor:pointer;margin-bottom:14px;overflow:visible}
+.music-progress::before{content:"";position:absolute;inset:0;border-radius:999px;background:var(--line);overflow:hidden}
+.progress-fill{position:absolute;left:0;top:0;height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent-2));z-index:1}
+.progress-fill::after{
+  content:"";position:absolute;right:-4px;top:50%;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:2px solid var(--accent);transform:translateY(-50%) scale(0);
+  transition:transform .2s var(--ease);box-shadow:0 1px 4px rgba(0,0,0,.25);
+}
+.music-progress:hover .progress-fill::after{transform:translateY(-50%) scale(1)}
+.music-controls{display:flex;align-items:center;justify-content:center;gap:18px}
+.m-btn{
+  width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--bg-soft);color:var(--text);
+  cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-card);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.m-btn:hover{transform:translateY(-2px)}
+.m-btn:active{transform:translateY(1px)}
+.m-btn.play-main{
+  width:52px;height:52px;border-radius:16px;font-size:19px;color:#fff;border:none;
+  background:linear-gradient(135deg,var(--accent-fill),var(--accent-dark));box-shadow:var(--shadow-btn);
+}
+.m-btn.play-main:active{box-shadow:var(--shadow-btn-press)}
+.m-btn i{font-style:normal;line-height:1}
+.music-card h3 i{color:var(--accent)}
+.music-fallback{
+  display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:10px;
+  background:var(--bg-soft);border:1px dashed var(--line);color:var(--text-sub);
+  border-radius:12px;padding:8px 10px;font-size:12px;
+}
+.music-fallback small{color:var(--placeholder-text);font-size:11.5px}
+
+/* ===================== 入场动画（渐进增强） ===================== */
+@keyframes riseIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes popIn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rise{animation:riseIn .6s ease both}
+.fade{animation:fadeIn .5s ease both}
+.pop{animation:popIn .5s ease both}
+/* 滚动入场（渐进增强）：由脚本标记 .reveal，进入视口后加 .shown 播放；不支持时元素默认可见 */
+.reveal{opacity:0;transform:translateY(22px);animation:none !important}
+.reveal.shown{animation:riseIn .6s var(--ease) both !important}
+.reveal.fade-reveal{transform:none;animation:none !important}
+.reveal.fade-reveal.shown{animation:fadeIn .5s var(--ease) both !important}
+/* 入场结束后清理：移除动画占用，让 :hover 的 transform 正常生效 */
+.is-settled{animation:none !important;opacity:1 !important;transform:none !important}
+.cards .card:nth-child(2){animation-delay:.08s}
+.cards .card:nth-child(3){animation-delay:.16s}
+.cards .card:nth-child(4){animation-delay:.24s}
+.cards .card:nth-child(5){animation-delay:.32s}
+.cards .card:nth-child(6){animation-delay:.40s}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+}
+
+footer{padding:28px 0 36px;text-align:center;color:var(--text-sub);font-size:13px;border-top:1px solid var(--line)}
+.footer-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:9px;text-align:center}
+.footer-logo{width:34px;height:34px;border-radius:10px;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+
+/* ===================== 回到顶部 ===================== */
+.to-top{
+  position:fixed;right:22px;bottom:22px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--bg-card);color:var(--accent);
+  font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  box-shadow:var(--shadow-card);
+  opacity:0;visibility:hidden;transform:translateY(14px);
+  transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s,background .2s,color .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent-fill);color:#fff;transform:translateY(-3px)}
+
+/* ===================== 响应式：平板 / 手机窄屏 ===================== */
+@media (max-width:860px){
+  .cards{grid-template-columns:1fr 1fr}
+  .media-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .player-layout{grid-template-columns:1fr}
+  .music-card{min-width:0;padding-left:22px}
+}
+@media (max-width:600px){
+  .clock{display:none}
+  .cards{grid-template-columns:1fr}
+  .info-table{grid-template-columns:1fr}
+  .info-table .row:nth-child(odd){border-right:none}
+  .info-table .row:last-child{border-bottom:1px solid var(--line)}
+  .stats-grid{grid-template-columns:1fr}
+  .tag-row{grid-template-columns:1fr}
+  .tag-row .tag:last-child:nth-child(odd){grid-column:auto}
+  .music-main{flex-direction:column;gap:12px}
+  .music-body{text-align:center}
+  .music-head{justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="bg-aura" aria-hidden="true"><span class="aura-a"></span><span class="aura-b"></span><span class="aura-c"></span></div>
+<div class="read-progress" id="readProgress" aria-hidden="true"></div>
+<noscript><div style="padding:20px;text-align:center">本页面需要开启 JavaScript 才能正常显示时钟与轮播效果。</div></noscript>
+
+<!-- ===================== 顶部栏：时钟 + 主题切换 ===================== -->
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand"><img class="brand-logo" src="assets/images/logo.webp" alt="品牌 Logo" width="30" height="30" decoding="async"><span>驾驶员简历</span></div>
+    <div class="top-actions">
+      <div class="clock" id="clock">--</div>
+      <button class="theme-btn" id="themeBtn" type="button" title="切换昼夜模式">
+        <i id="themeIcon" class="fa fa-adjust" aria-hidden="true"></i><span id="themeLabel">自动</span>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+
+<!-- ===================== Hero：全屏背景轮播 + 悬浮信息卡片 ===================== -->
+<section class="hero" id="heroStage">
+  <h1 class="sr-only">托尔胡玛 · A1/A2 职业驾驶员个人简历</h1>
+  <div class="carousel hero-bg" id="carousel" role="region" aria-roledescription="轮播图" aria-label="准驾车型展示">
+    <div class="carousel-track" id="carouselTrack">
+      <div class="slide" role="group" aria-roledescription="幻灯片" aria-label="第 1 张，共 2 张">
+        <img src="assets/images/truck.webp" alt="A2 重型厢式货车" width="1000" height="1082" decoding="async" fetchpriority="high" onerror="this.remove()" onload="if(this.nextElementSibling)this.nextElementSibling.style.display='none'">
+        <div class="ph"><div class="icon">🚚</div><small>货车图片占位 · assets/images/truck.webp</small></div>
+        <div class="slide-caption"><span class="cap-badge">A2 准驾</span>重型厢式货车 · 长途货运驾驶</div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="幻灯片" aria-label="第 2 张，共 2 张">
+        <img src="assets/images/bus.webp" alt="A1 大型客车" width="1000" height="1001" decoding="async" onerror="this.remove()" onload="if(this.nextElementSibling)this.nextElementSibling.style.display='none'">
+        <div class="ph"><div class="icon">🚌</div><small>客车图片占位 · assets/images/bus.webp</small></div>
+        <div class="slide-caption"><span class="cap-badge">A1 准驾</span>大型客车 · 客运服务驾驶</div>
+      </div>
+    </div>
+    <button class="carousel-btn prev" id="prevBtn" type="button" aria-label="上一张">‹</button>
+    <button class="carousel-btn next" id="nextBtn" type="button" aria-label="下一张">›</button>
+    <div class="carousel-dots" id="dots" role="group" aria-label="切换轮播图片"></div>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="hero-road" aria-hidden="true"></div>
+  <button class="fs-btn" id="fsBtn" type="button" aria-label="全屏切换">⛶</button>
+</section>
+
+<!-- ===================== 音乐播放器（全站唯一） ===================== -->
+<section>
+  <div class="wrap">
+    <div class="section-title fade"><div class="bar"></div><h2>个人简介与背景音乐</h2><small>二十余年职业驾驶，安全行车是本分</small></div>
+    <div class="player-layout">
+      <div class="info-card rise">
+        <h3>🧑‍✈️ 个人简介与联系方式</h3>
+        <div class="profile-top">
+          <img class="profile-avatar" src="assets/images/avatar.webp" alt="个人头像" width="240" height="240" loading="lazy" decoding="async" onerror="this.remove()">
+          <div>
+            <div class="profile-name">吐****力</div>
+            <div class="profile-role">职业驾驶员 · A1/A2 准驾 · 客运与货运双线</div>
+          </div>
+        </div>
+        <div class="profile-row"><span>联系电话</span><span>133****5518</span></div>
+        <div class="profile-row"><span>电子邮箱</span><a class="contact-link" href="mailto:1661440665@qq.com">1661440665@qq.com</a></div>
+        <div class="profile-row"><span>准驾车型</span><span>A1 · A2（大型客车 / 牵引车 / 重型货车）</span></div>
+        <div class="profile-row"><span>累计驾龄</span><span>20 年以上 · 安全行车零责任事故</span></div>
+      </div>
+      <div class="music-card rise" id="musicCard">
+        <h3><i class="fa fa-music" aria-hidden="true"></i> 背景音乐播放器</h3>
+        <div class="music-main">
+          <div class="album">
+            <img id="albumImg" src="assets/images/cover.svg" alt="专辑封面" width="78" height="78" loading="lazy" decoding="async" onerror="this.remove()">
+            <div class="album-icon" id="albumIcon"><i class="fa fa-music" aria-hidden="true"></i></div>
+          </div>
+          <div class="music-body">
+            <div class="music-head">
+              <div>
+                <div class="music-title" id="trackTitle">一路向西 · 背景音乐</div>
+                <div class="music-artist" id="trackArtist">旅途随行 · 点亮驾驶时光</div>
+              </div>
+              <div class="music-time"><span id="curTime">0:00</span> / <span id="durTime">0:00</span></div>
+            </div>
+            <div class="music-progress" id="progressBar" role="slider" tabindex="0" aria-label="播放进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0:00 / 0:00"><div class="progress-fill" id="progressFill"></div></div>
+            <div class="music-controls">
+              <button class="m-btn" id="prevTrack" type="button" aria-label="上一首"><i class="fa fa-step-backward" aria-hidden="true"></i></button>
+              <button class="m-btn play-main" id="playBtn" type="button" aria-label="播放"><i id="playIcon" class="fa fa-play" aria-hidden="true"></i></button>
+              <button class="m-btn" id="nextTrack" type="button" aria-label="下一首"><i class="fa fa-step-forward" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="music-fallback hidden" id="musicFallback">🎵 音乐待上线<small>配置曲目后，这里将随简历一同播放</small></div>
+        <audio id="mainAudio" preload="none"></audio>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 基本信息 ===================== -->
+<section>
+  <div class="wrap">
+    <div class="section-title fade"><div class="bar"></div><h2>基本信息</h2><small>个人概况与准驾资质一览</small></div>
+    <div class="info-table">
+      <div class="row"><div class="k">姓　名</div><div class="v">吐****力</div></div>
+      <div class="row"><div class="k">性　别</div><div class="v">男</div></div>
+      <div class="row"><div class="k">年　龄</div><div class="v">44 岁</div></div>
+      <div class="row"><div class="k">现居地</div><div class="v">中国·新疆·阿图什市</div></div>
+      <div class="row"><div class="k">联系电话</div><div class="v">133****5518</div></div>
+      <div class="row"><div class="k">电子邮箱</div><div class="v"><a class="contact-link" href="mailto:1661440665@qq.com">1661440665@qq.com</a></div></div>
+      <div class="row"><div class="k">驾驶证类型</div><div class="v">A1·A2（大型客车 / 牵引车 / 重型货车）</div></div>
+      <div class="row"><div class="k">累计驾龄</div><div class="v">20 年以上</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 工作经历与自我评价（单卡片） ===================== -->
+<section>
+  <div class="wrap">
+    <div class="section-title fade"><div class="bar"></div><h2>工作经历与自我评价</h2><small>岗位职责、驾驶习惯与个人优势</small></div>
+    <div class="card profile-card rise">
+      <h3>📝 工作经历与自我评价</h3>
+      <p class="ev-intro">自 2005 年参加工作以来，始终坚守驾驶员岗位，勤恳务实、恪尽职守。二十余年手握方向盘，坚持「安全第一、服务至上」，圆满完成各类出行保障任务，全程无重大交通责任事故、无违章不良记录。丰富的道路经验、扎实的驾驶技术与高度的交通安全意识，是这份职业最踏实的底气。</p>
+      <div class="ev-block">
+        <h4>🛠️ 岗位职责</h4>
+        <ul>
+          <li>服从调度安排，保质保量完成公务出行、人员接送、物资转运等驾驶保障任务；</li>
+          <li>严格执行出车前检查制度，定期保养、及时报修，确保车辆始终处于良好运行状态；</li>
+          <li>负责车内清洁与整洁，营造舒适、得体的乘车环境；</li>
+          <li>主动配合各项工作安排，踏实稳重、责任心强，遇事不推诿、任劳任怨。</li>
+        </ul>
+      </div>
+      <div class="ev-block">
+        <h4>🚦 驾驶习惯</h4>
+        <ul>
+          <li>每次出车前提前规划路线，逐一检查灯光、轮胎、刹车、油量等关键部位，防患于未然；</li>
+          <li>严守交通法规，不超速、不疲劳驾驶、不开斗气车，始终把安全放在首位；</li>
+          <li>文明礼让、平稳驾驶，保持安全车距，以细腻操作守护每一程平稳；</li>
+          <li>熟悉本地及周边路网，科学规划行程，做到准时、高效、少绕行。</li>
+        </ul>
+      </div>
+      <div class="ev-block">
+        <h4>🌟 个人优势</h4>
+        <ol class="adv-list">
+          <li>驾龄二十余年，大型客车与重型货车均能熟练驾驶，适应多种车型与复杂路况；</li>
+          <li>安全意识突出，多年安全行车零责任事故、零违章记录，职业素养过硬；</li>
+          <li>工作踏实、服从调度，长短途任务均可承接，时间观念强、随叫随到；</li>
+          <li>爱护车辆、注重养护，车况稳定、车内整洁，让每一次出行都安心放心。</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 驾驶经历与专业技能（单卡片时间线） ===================== -->
+<section>
+  <div class="wrap">
+    <div class="section-title fade"><div class="bar"></div><h2>驾驶经历与专业技能</h2><small>个人经历时间线与专业技能概览</small></div>
+    <div class="card timeline-card rise">
+      <h3>📋 驾驶经历时间线</h3>
+      <ul class="timeline">
+        <li class="tl-item">
+          <div class="tl-date">2001.11 — 2003.12</div>
+          <div class="tl-text">应征入伍，服役于部队，锤炼纪律意识与责任担当</div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">2002</div>
+          <div class="tl-text">服役期间表现突出，获评「优秀士兵」</div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">2004.09</div>
+          <div class="tl-text">取得机动车驾驶证，开启职业驾驶之路</div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">2005.12</div>
+          <div class="tl-text">正式参加工作，走上专职驾驶员岗位</div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">2017 / 2019 / 2022 </div>
+          <div class="tl-text">多次获评年度考核优秀，工作表现持续获认可</div>
+        </li>
+      </ul>
+      <h3 class="skills-title">🛠️ 专业技能</h3>
+      <div class="tag-row">
+        <span class="tag"><i class="fa fa-car" aria-hidden="true"></i>出车前车况检查</span>
+        <span class="tag"><i class="fa fa-road" aria-hidden="true"></i>规范平稳驾驶</span>
+        <span class="tag"><i class="fa fa-map-marker" aria-hidden="true"></i>长途路线规划</span>
+        <span class="tag alt"><i class="fa fa-life-ring" aria-hidden="true"></i>突发情况处置</span>
+        <span class="tag"><i class="fa fa-wrench" aria-hidden="true"></i>车辆日常养护</span>
+        <span class="tag"><i class="fa fa-shield" aria-hidden="true"></i>安全行车意识</span>
+        <span class="tag alt"><i class="fa fa-comments" aria-hidden="true"></i>服务沟通礼仪</span>
+      </div>
+      <div class="timeline-summary">多年道路驾驶经验沉淀，工作态度踏实严谨，始终把安全行车与车辆状况放在首位。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 视频 + 车辆配图 ===================== -->
+<section>
+  <div class="wrap">
+    <div class="section-title fade"><div class="bar"></div><h2>视频展示</h2><small>行车记录与准驾车型一览</small></div>
+    <div class="media-grid">
+      <div class="player-card">
+        <h3>🎬 交通安全宣传教育片</h3>
+        <div class="video-box">
+          <!-- DPlayer 挂载容器；视频源、封面和右上角 Logo 在下方脚本中配置，初始化失败时显示占位提示 -->
+          <div id="dplayer"></div>
+          <div class="media-fallback hidden" id="videoFallback">🎬 视频即将上线<small>行车记录视频整理完成后将在此展示</small></div>
+        </div>
+        <div class="media-tip" style="margin-top:14px">个人介绍 / 行车记录视频 · 支持倍速播放与全屏观看。</div>
+      </div>
+      <div class="player-card">
+        <h3>🚚 A2 准驾 · 重型厢式货车</h3>
+        <div class="media-photo">
+          <img src="assets/images/truck.webp" alt="A2 重型厢式货车" width="1000" height="1082" loading="lazy" decoding="async" onerror="this.remove()" onload="if(this.nextElementSibling)this.nextElementSibling.style.display='none'">
+          <div class="ph"><div class="icon">🚚</div><small>货车图片占位 · assets/images/truck.webp</small></div>
+        </div>
+        <div class="media-tip" style="margin-top:14px">A2 准驾车型展示 · 重型厢式货车，长期从事长途货运驾驶。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 职业亮点卡片 ===================== -->
+<section>
+  <div class="wrap">
+    <div class="section-title fade"><div class="bar"></div><h2>职业亮点</h2><small>数字背后的驾驶履历</small></div>
+    <div class="stats-grid">
+      <div class="card stat-card rise">
+        <div class="stat-icon">🕰️</div>
+        <div class="stat-num">20+</div>
+        <div class="stat-label">年累计驾龄</div>
+        <div class="stat-note">2004 年取证 · 二十余年安全行车</div>
+      </div>
+      <div class="card stat-card rise">
+        <div class="stat-icon">🚌</div>
+        <div class="stat-num">A1·A2</div>
+        <div class="stat-label">准驾车型</div>
+        <div class="stat-note">大型客车 / 牵引车 / 重型货车</div>
+      </div>
+      <div class="card stat-card rise">
+        <div class="stat-icon">🛡️</div>
+        <div class="stat-num">0</div>
+        <div class="stat-label">重大交通责任事故</div>
+        <div class="stat-note">安全第一，防患于未然</div>
+      </div>
+      <div class="card stat-card rise">
+        <div class="stat-icon">🏅</div>
+        <div class="stat-num">3</div>
+        <div class="stat-label">年度考核优秀</div>
+        <div class="stat-note">2017 / 2019 / 2022 年</div>
+      </div>
+    </div>
+
+    <div class="section-title fade stats-title"><div class="bar"></div><h2>站点统计</h2><small>感谢每一位关注这份简历的朋友</small></div>
+    <div class="stats-grid">
+      <div class="card stat-card rise">
+        <div class="stat-icon">👁️</div>
+        <div class="stat-num" id="statViews">0</div>
+        <div class="stat-label">访问次数</div>
+        <div class="stat-note">累计访问人次</div>
+      </div>
+      <div class="card stat-card rise">
+        <div class="stat-icon">🟢</div>
+        <div class="stat-num" id="statOnline">1</div>
+        <div class="stat-label">当前在线</div>
+        <div class="stat-note">当前浏览这份简历</div>
+      </div>
+      <div class="card stat-card rise">
+        <div class="stat-icon">🌐</div>
+        <div class="stat-num" id="statVisitors">1</div>
+        <div class="stat-label">今日 IP 数</div>
+        <div class="stat-note">今日新增关注</div>
+      </div>
+      <div class="card stat-card rise">
+        <div class="stat-icon">📅</div>
+        <div class="stat-num" id="statDays">0</div>
+        <div class="stat-label">本站已运行天数</div>
+        <div class="stat-note">自上线之日起计算</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <img class="footer-logo" src="assets/images/logo.webp" alt="品牌 Logo" width="128" height="128" loading="lazy" decoding="async">
+      <span>用心驾驶，平安每一程 · 职业驾驶员个人简历</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部"><i class="fa fa-angle-up" aria-hidden="true"></i></button>
+
+<!-- DPlayer 本地脚本：assets/vendor/DPlayer.min.js；加载或初始化失败时降级为原生 video -->
+<script src="assets/vendor/DPlayer.min.js"></script>
+<script>
+/* ===================== 本地存储（兼容隐私模式 / 禁用存储的浏览器） ===================== */
+var Store = {
+  get:function(key){
+    try{ return localStorage.getItem(key); }catch(e){ return null; }
+  },
+  set:function(key,val){
+    try{ localStorage.setItem(key,val); }catch(e){}
+  }
+};
+
+/* ===================== 实时时钟：年 / 月 / 日 / 星期 / 时:分 ===================== */
+(function(){
+  var week = ["星期日","星期一","星期二","星期三","星期四","星期五","星期六"];
+  var el = document.getElementById("clock");
+  function pad(n){return n<10?"0"+n:""+n;}
+  function tick(){
+    var d = new Date();
+    el.innerHTML = d.getFullYear()+"年"+(d.getMonth()+1)+"月"+d.getDate()+"日 "+week[d.getDay()]+" <b>"+pad(d.getHours())+":"+pad(d.getMinutes())+":"+pad(d.getSeconds())+"</b>";
+  }
+  tick(); setInterval(tick,1000);
+})();
+
+/* ===================== 昼夜模式：自动（系统 + 时间段）+ 手动 ===================== */
+(function(){
+  var root = document.documentElement;
+  var btn = document.getElementById("themeBtn");
+  var label = document.getElementById("themeLabel");
+  var icon = document.getElementById("themeIcon");
+  var meta = document.querySelector('meta[name="theme-color"]');
+  var modes = ["auto","light","dark"];
+  var names = {auto:"自动",light:"浅色",dark:"深色"};
+  var icons = {auto:"fa fa-adjust",light:"fa fa-sun-o",dark:"fa fa-moon-o"};
+  var mode = Store.get("resume-theme") || "auto";
+  if(modes.indexOf(mode) === -1) mode = "auto";
+
+  function resolve(){
+    if(mode === "auto"){
+      var hour = new Date().getHours();
+      var systemDark = false;
+      if(window.matchMedia){
+        var mq = window.matchMedia("(prefers-color-scheme: dark)");
+        systemDark = !!mq.matches;
+      }
+      var timeDark = hour < 6 || hour >= 18;
+      return (systemDark || timeDark) ? "dark" : "light";
+    }
+    return mode;
+  }
+  function apply(){
+    var resolved = resolve();
+    root.setAttribute("data-theme", resolved);
+    root.setAttribute("data-mode", mode);
+    label.textContent = names[mode];
+    icon.className = icons[mode];
+    btn.setAttribute("aria-label", "切换显示主题，当前：" + names[mode]);
+    if(meta){ meta.setAttribute("content", resolved === "dark" ? "#10181b" : "#0e8a80"); }
+  }
+  var autoTimer = null;
+  function scheduleAuto(){
+    clearInterval(autoTimer);
+    autoTimer = null;
+    if(mode === "auto"){ autoTimer = setInterval(apply, 60000); }
+  }
+  btn.addEventListener("click", function(){
+    mode = modes[(modes.indexOf(mode)+1) % modes.length];
+    Store.set("resume-theme", mode);
+    apply();
+    scheduleAuto();
+  });
+  if(window.matchMedia){
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    if(mq.addEventListener){ mq.addEventListener("change", apply); }
+    else if(mq.addListener){ mq.addListener(apply); }
+  }
+  apply();
+  /* 自动模式下每分钟复核时段，跨过 18:00 / 6:00 时自动切换 */
+  scheduleAuto();
+})();
+
+/* ===================== 轮播逻辑：自动播放 + 左右箭头 + 指示圆点 ===================== */
+(function(){
+  var track = document.getElementById("carouselTrack");
+  if(!track){ return; }
+  var slides = track.children;
+  var dotsBox = document.getElementById("dots");
+  var carousel = document.getElementById("carousel");
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var idx = 0, timer = null, i;
+  for(i=0;i<slides.length;i++){
+    var dot = document.createElement("button");
+    dot.type = "button";
+    dot.setAttribute("aria-label", "查看第 " + (i+1) + " 张图片");
+    (function(n, btn){
+      btn.addEventListener("click", function(e){ go(n); if(e.detail > 0){ btn.blur(); } });
+    })(i, dot);
+    dotsBox.appendChild(dot);
+  }
+  var dots = dotsBox.children;
+  function render(){
+    track.style.transform = "translateX(-"+idx*100+"%)";
+    for(var j=0;j<dots.length;j++){
+      if(j===idx){ dots[j].classList.add("on"); dots[j].setAttribute("aria-current","true"); }
+      else { dots[j].classList.remove("on"); dots[j].removeAttribute("aria-current"); }
+    }
+  }
+  function go(n){
+    idx = (n+slides.length)%slides.length; render(); restart();
+  }
+  function restart(){
+    clearInterval(timer);
+    timer = null;
+    if(reduceMotion || document.hidden) return;
+    if(carousel && (carousel.contains(document.activeElement) || (carousel.matches && carousel.matches(":hover")))) return;
+    timer = setInterval(function(){ go(idx+1); }, 4000);
+  }
+  function pause(){ clearInterval(timer); timer = null; }
+  document.getElementById("prevBtn").addEventListener("click", function(e){ go(idx-1); if(e.detail > 0){ this.blur(); } });
+  document.getElementById("nextBtn").addEventListener("click", function(e){ go(idx+1); if(e.detail > 0){ this.blur(); } });
+
+  /* 悬停或键盘聚焦时暂停自动播放，离开后恢复 */
+  if(carousel){
+    carousel.addEventListener("mouseenter", pause);
+    carousel.addEventListener("mouseleave", restart);
+    carousel.addEventListener("focusin", pause);
+    carousel.addEventListener("focusout", function(){ if(!carousel.contains(document.activeElement)){ restart(); } });
+  }
+  /* 键盘左右方向键切换（焦点不在输入、媒体或交互元素时） */
+  document.addEventListener("keydown", function(e){
+    if(e.ctrlKey || e.metaKey || e.altKey) return;
+    var t = e.target || document.activeElement;
+    var tag = (t && t.tagName || "").toLowerCase();
+    if(tag === "input" || tag === "textarea" || tag === "select" || tag === "button" || tag === "a" || tag === "video" || tag === "audio") return;
+    if(t && t.isContentEditable) return;
+    if(e.key === "ArrowLeft"){ go(idx-1); }
+    else if(e.key === "ArrowRight"){ go(idx+1); }
+  });
+  /* 页面切到后台时暂停，回到前台恢复，避免无效计时 */
+  document.addEventListener("visibilitychange", function(){
+    if(document.hidden){ pause(); } else { restart(); }
+  });
+  render(); restart();
+})();
+
+/* ===================== 全屏切换：Fullscreen API，不支持时隐藏按钮 ===================== */
+(function(){
+  var stage = document.getElementById("heroStage");
+  var btn = document.getElementById("fsBtn");
+  var fsEnabled = document.fullscreenEnabled || document.webkitFullscreenEnabled;
+  if(!stage || !btn){ return; }
+  if(!fsEnabled){ btn.style.display = "none"; return; }
+
+  function currentFs(){ return document.fullscreenElement || document.webkitFullscreenElement; }
+  function onFsChange(){ btn.textContent = currentFs() ? "⤡" : "⛶"; }
+  document.addEventListener("fullscreenchange", onFsChange);
+  if(document.webkitFullscreenchange !== undefined){ document.addEventListener("webkitfullscreenchange", onFsChange); }
+
+  btn.addEventListener("click", function(){
+    if(currentFs()){
+      if(document.exitFullscreen){ document.exitFullscreen(); }
+      else if(document.webkitExitFullscreen){ document.webkitExitFullscreen(); }
+    }else{
+      if(stage.requestFullscreen){ stage.requestFullscreen(); }
+      else if(stage.webkitRequestFullscreen){ stage.webkitRequestFullscreen(); }
+    }
+  });
+})();
+
+/* ===================== DPlayer 视频播放器（本地 vendor；失败时降级原生 video） ===================== */
+(function(){
+  var container = document.getElementById("dplayer");
+  var vFb = document.getElementById("videoFallback");
+  if(!container){ return; }
+
+  /* 配置区：视频源、封面、右上角 Logo、播放器主题色 */
+  var VIDEO_SRC = "assets/images/123.mp4";
+  var VIDEO_POSTER = "assets/images/poster.jpg";
+  var VIDEO_LOGO = "assets/images/logo.webp";
+  var THEME = "#0a766d";
+
+  function showFallback(){ if(vFb){ vFb.classList.remove("hidden"); } }
+  function nativeFallback(){
+    /* DPlayer 脚本未加载或初始化失败时使用原生 video；本地路径同上 */
+    var video = document.createElement("video");
+    video.controls = true;
+    video.preload = "metadata";
+    video.poster = VIDEO_POSTER;
+    video.src = VIDEO_SRC;
+    video.setAttribute("playsinline", "");
+    video.style.cssText = "position:absolute;inset:0;width:100%;height:100%;object-fit:contain";
+    video.addEventListener("error", showFallback);
+    container.appendChild(video);
+  }
+  function patchDPlayerFields(){
+    /* DPlayer 1.25 的复选框模板只有 name 没有 id，label 的 for 指向不存在的 id；
+       弹幕输入框也没有 id/name。初始化后补齐属性，消除 Chrome DevTools Issues。 */
+    var toggleIds = {
+      ".dplayer-toggle-setting-input": "dplayer-toggle",
+      ".dplayer-showdan-setting-input": "dplayer-toggle-dan",
+      ".dplayer-danunlimit-setting-input": "dplayer-toggle-danunlimit"
+    };
+    Object.keys(toggleIds).forEach(function(sel){
+      var el = container.querySelector(sel);
+      if(el){ el.id = toggleIds[sel]; }
+    });
+    var commentInput = container.querySelector(".dplayer-comment-input");
+    if(commentInput){
+      commentInput.id = "dplayer-comment-input";
+      commentInput.name = "dplayer-comment";
+      commentInput.setAttribute("aria-label", "输入弹幕");
+    }
+  }
+
+  if(typeof DPlayer !== "undefined"){
+    try{
+      var dp = new DPlayer({
+        container: container,
+        lang: "zh-cn",
+        theme: THEME,
+        autoplay: false,
+        loop: false,
+        volume: 0.8,
+        preload: "metadata",
+        hotkey: true,
+        mutex: true,
+        logo: VIDEO_LOGO,
+        playbackSpeed: [0.5, 1, 1.25, 1.5, 2],
+        video: { url: VIDEO_SRC, pic: VIDEO_POSTER, type: "auto" }
+      });
+      container.__dp = dp; /* 播放器实例引用，便于浏览器自检 */
+      patchDPlayerFields();
+      dp.on("error", showFallback);
+    }catch(err){
+      console.warn("DPlayer 初始化失败，降级为原生 video：", err);
+      nativeFallback();
+    }
+  }else{
+    nativeFallback();
+  }
+})();
+
+/* ===================== 音乐播放器：全站唯一 ===================== */
+(function(){
+  /* 配置区：曲名、歌手、音频直链、封面均可替换；音频首次点击播放时才请求，不拖慢首屏 */
+  var TRACKS = [
+    {title:"Coca Cola · 乃格", artist:"旅途随行 · 点亮驾驶时光", src:"https://music.163.com/song/media/outer/url?id=3346409715.mp3", cover:""},
+    {title:"PESHTA · Xamdam Sobirov", artist:"平稳驾驶 · 安心每一程", src:"https://music.163.com/song/media/outer/url?id=3421301549.mp3", cover:""}
+  ];
+  var audio = document.getElementById("mainAudio");
+  var btn = document.getElementById("playBtn"), icon = document.getElementById("playIcon");
+  var titleEl = document.getElementById("trackTitle"), artistEl = document.getElementById("trackArtist");
+  var curEl = document.getElementById("curTime"), durEl = document.getElementById("durTime");
+  var fill = document.getElementById("progressFill"), bar = document.getElementById("progressBar");
+  var fb = document.getElementById("musicFallback");
+  var coverImg = document.getElementById("albumImg"), coverIcon = document.getElementById("albumIcon");
+  var idx = 0, sourceIdx = -1;
+
+  function fmt(s){ if(isNaN(s) || !isFinite(s)) return "0:00"; var m = Math.floor(s/60), sec = Math.floor(s%60); return m + ":" + (sec<10?"0":"") + sec; }
+
+  function renderCover(){
+    var t = TRACKS[idx];
+    var src = t.cover || "assets/images/cover.svg";
+    if(coverImg.getAttribute("src") !== src){ coverImg.src = src; }
+    coverImg.style.display = "block";
+    coverIcon.style.display = "none";
+  }
+
+  function load(i){
+    idx = (i + TRACKS.length) % TRACKS.length;
+    var t = TRACKS[idx];
+    titleEl.textContent = t.title;
+    artistEl.textContent = t.artist;
+    if(sourceIdx !== idx){
+      audio.removeAttribute("src");
+      audio.load();
+      sourceIdx = -1;
+    }
+    renderCover();
+    fill.style.width = "0%";
+    curEl.textContent = "0:00";
+    durEl.textContent = "0:00";
+    bar.setAttribute("aria-valuenow", "0");
+    bar.setAttribute("aria-valuetext", "0:00 / 0:00");
+    fb.classList.add("hidden");
+  }
+  function ensureSource(){
+    if(sourceIdx === idx) return;
+    audio.src = TRACKS[idx].src;
+    sourceIdx = idx;
+  }
+  function tryPlay(){
+    ensureSource();
+    var p = audio.play();
+    if(p && typeof p.catch === "function"){ p.catch(function(){ fb.classList.remove("hidden"); }); }
+  }
+  function toggle(){
+    if(audio.paused){ tryPlay(); }
+    else { audio.pause(); }
+  }
+  btn.addEventListener("click", toggle);
+  document.getElementById("prevTrack").addEventListener("click", function(){ load(idx-1); tryPlay(); });
+  document.getElementById("nextTrack").addEventListener("click", function(){ load(idx+1); tryPlay(); });
+
+  audio.addEventListener("loadedmetadata", function(){ durEl.textContent = fmt(audio.duration); });
+  audio.addEventListener("timeupdate", function(){
+    if(audio.duration){
+      var pct = audio.currentTime/audio.duration*100;
+      fill.style.width = pct + "%";
+      bar.setAttribute("aria-valuenow", Math.round(pct));
+      bar.setAttribute("aria-valuetext", fmt(audio.currentTime) + " / " + fmt(audio.duration));
+    }
+    curEl.textContent = fmt(audio.currentTime);
+  });
+  var mCard = document.getElementById("musicCard");
+  audio.addEventListener("play", function(){ icon.className = "fa fa-pause"; btn.setAttribute("aria-label","暂停"); if(mCard) mCard.classList.add("playing"); });
+  audio.addEventListener("pause", function(){ icon.className = "fa fa-play"; btn.setAttribute("aria-label","播放"); if(mCard) mCard.classList.remove("playing"); });
+  audio.addEventListener("ended", function(){ load(idx+1); tryPlay(); });
+  audio.addEventListener("error", function(){ sourceIdx = -1; fb.classList.remove("hidden"); });
+  coverImg.addEventListener("error", function(){ coverImg.style.display = "none"; coverIcon.style.display = "flex"; });
+
+  function seekTo(sec){
+    if(!isFinite(audio.duration) || !audio.duration) return;
+    audio.currentTime = Math.max(0, Math.min(audio.duration, sec));
+  }
+  bar.addEventListener("click", function(e){
+    if(!audio.duration) return;
+    var r = bar.getBoundingClientRect();
+    var ratio = (e.clientX - r.left) / r.width;
+    seekTo(ratio * audio.duration);
+  });
+  bar.addEventListener("keydown", function(e){
+    var handled = true;
+    if(e.key === "ArrowRight" || e.key === "ArrowUp"){ seekTo(audio.currentTime + 5); }
+    else if(e.key === "ArrowLeft" || e.key === "ArrowDown"){ seekTo(audio.currentTime - 5); }
+    else if(e.key === "Home"){ seekTo(0); }
+    else if(e.key === "End"){ seekTo(audio.duration); }
+    else if(e.key === "PageUp"){ seekTo(audio.currentTime + 30); }
+    else if(e.key === "PageDown"){ seekTo(audio.currentTime - 30); }
+    else { handled = false; }
+    if(handled) e.preventDefault();
+  });
+  load(0);
+})();
+
+/* ===================== 站点统计：访问次数 / 在线演示 / 当日访客 / 运行天数 ===================== */
+(function(){
+  /* 配置区：上线起始日期（YYYY-MM-DD） */
+  var START_DATE = "2012-10-18";
+
+  var viewsEl = document.getElementById("statViews");
+  var onlineEl = document.getElementById("statOnline");
+  var visitorEl = document.getElementById("statVisitors");
+  var daysEl = document.getElementById("statDays");
+  if(!viewsEl || !daysEl){ return; }
+
+  /* 访问次数：每次打开 / 刷新累加 1，localStorage 持久保存 */
+  var views = parseInt(Store.get("resume-views") || "0", 10) || 0;
+  views += 1;
+  Store.set("resume-views", String(views));
+
+  /* 当前在线：静态网页无后端，仅当前会话本地演示值 */
+  var online = 1;
+
+  /* 本站已运行天数：按配置起始日期到当前日期计算 */
+  var start = new Date(START_DATE + "T00:00:00");
+  var days = Math.max(0, Math.floor((Date.now() - start.getTime()) / 86400000));
+
+  /* 今日 IP 数：本地浏览器会话演示计数；当天首次打开记 1 个访客，同日刷新不重复累加，跨天自动重置 */
+  var now = new Date();
+  var dateKey = now.getFullYear() + "-" + (now.getMonth() + 1) + "-" + now.getDate();
+  var visitors = parseInt(Store.get("resume-visitor-count") || "0", 10) || 0;
+  if(Store.get("resume-visitor-date") !== dateKey){
+    visitors = 1;
+    Store.set("resume-visitor-date", dateKey);
+    Store.set("resume-visitor-count", "1");
+  }
+
+  function countUp(el, target){
+    var started = null, duration = 700;
+    function step(ts){
+      if(!started){ started = ts; }
+      var p = Math.min(1, (ts - started) / duration);
+      el.textContent = Math.round(target * p);
+      if(p < 1){ requestAnimationFrame(step); }
+    }
+    requestAnimationFrame(step);
+  }
+
+  countUp(viewsEl, views);
+  countUp(onlineEl, online);
+  countUp(visitorEl, visitors);
+  countUp(daysEl, days);
+})();
+
+/* ===================== 滚动入场：元素进入视口时再播放动画 ===================== */
+(function(){
+  if(!("IntersectionObserver" in window)) return; /* 不支持时保持默认可见 */
+  /* 尊重“减少动态效果”偏好 */
+  if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var targets = document.querySelectorAll(".rise, .fade, .card");
+  if(!targets.length) return;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      var el = en.target;
+      if(el.classList.contains("fade")) el.classList.add("fade-reveal");
+      el.classList.add("reveal", "shown");
+      /* 动画结束后清理，恢复 :hover 等交互态 */
+      el.addEventListener("animationend", function handler(ev){
+        if(ev.target !== el) return;
+        el.classList.remove("reveal", "shown", "fade-reveal");
+        el.classList.add("is-settled");
+        el.removeEventListener("animationend", handler);
+      });
+      io.unobserve(el);
+    });
+  }, {threshold:0.08, rootMargin:"0px 0px -40px 0px"});
+  Array.prototype.forEach.call(targets, function(el){
+    el.classList.add("reveal");
+    io.observe(el);
+  });
+})();
+
+/* ===================== 阅读进度条 + 回到顶部 ===================== */
+(function(){
+  var bar = document.getElementById("readProgress");
+  var toTop = document.getElementById("toTop");
+  var ticking = false;
+  function update(){
+    var doc = document.documentElement;
+    var max = (doc.scrollHeight - doc.clientHeight) || 1;
+    var pct = Math.min(100, Math.max(0, (window.scrollY || doc.scrollTop) / max * 100));
+    if(bar) bar.style.width = pct + "%";
+    if(toTop){
+      if((window.scrollY || doc.scrollTop) > 500) toTop.classList.add("show");
+      else toTop.classList.remove("show");
+    }
+    ticking = false;
+  }
+  window.addEventListener("scroll", function(){
+    if(!ticking){ window.requestAnimationFrame(update); ticking = true; }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener("click", function(){
+      window.scrollTo({top:0, behavior:"smooth"});
+    });
+  }
+  update();
+})();
+</script>
+</body>
+</html>
